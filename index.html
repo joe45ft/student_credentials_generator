@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Credentials Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="card">
+      <div class="badge">VIDEO.FLOW</div>
+
+      <h1>توليد بيانات الطالب</h1>
+      <p class="subtitle">اكتب اسم الطالب وسيتم إنشاء الإيميل والباسورد تلقائيًا.</p>
+
+      <div class="field">
+        <label for="studentName">اسم الطالب</label>
+        <input
+          id="studentName"
+          type="text"
+          placeholder="مثال: Ahmed Hany"
+          autocomplete="off"
+        />
+      </div>
+
+      <button id="generateBtn" class="generate-btn" type="button">
+        توليد البيانات
+      </button>
+
+      <p id="errorMessage" class="error" aria-live="polite"></p>
+
+      <div id="results" class="results hidden">
+        <div class="result-box">
+          <div class="result-header">
+            <span>الإيميل</span>
+            <button class="copy-btn" data-copy="emailOutput" type="button">نسخ</button>
+          </div>
+          <div id="emailOutput" class="result-value" dir="ltr"></div>
+        </div>
+
+        <div class="result-box">
+          <div class="result-header">
+            <span>الباسورد</span>
+            <button class="copy-btn" data-copy="passwordOutput" type="button">نسخ</button>
+          </div>
+          <div id="passwordOutput" class="result-value" dir="ltr"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
